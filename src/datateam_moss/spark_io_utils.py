@@ -307,7 +307,7 @@ def create_table_from_ddl(
     
     # Eventueel SID kolom toevoegen
     if genereer_sid:
-        prefixes = ("d_", "f_", "h_", "dlt_", "ref_")
+        prefixes = ("d_", "f_", "h_", "dlt_", "ref_", "cln_")
         if table_name_only.startswith(prefixes):
             entity_name = table_name_only.split("_", 1)[1]
         else:
